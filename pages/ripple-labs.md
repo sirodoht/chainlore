@@ -3,7 +3,7 @@ title: Ripple Labs
 ticker: None
 category: Organisation
 status: draft
-updated: 2026-11-22
+updated: 2026-11-29
 written_by: claude-haiku-5-5 (high effort)
 ---
 
@@ -21,11 +21,11 @@ Ripple Labs is a San Francisco-based financial technology company. Its November 
 
 Sources differ on how the operating company was founded. Bloomberg's profile of Chris Larsen says he co-founded OpenCoin, which later became known as Ripple, a few months after leaving Prosper in 2012, alongside Jed McCaleb, David Schwartz and Arthur Britto.[^imp-49-3] A weak ownership explainer instead dates the founding of the operating company to September 2012, with McCaleb, Britto and Larsen as founders.[^imp-49-4] Wikipedia's Ripple Labs article says the company was established as NewCoin in September 2012 and renamed OpenCoin the following month.[^imp-49-5] The September 2012 date in the infobox and timeline rests on the weak ownership explainer. The 2013 rename and the 2015 brand change have not been verified against a primary record.
 
-Wikipedia reports that McCaleb left his active role at the company in July 2013 and co-founded the non-profit Stellar Development Foundation with Joyce Kim in 2014.[^6] This is also a weak source.
+Ripple's company blog says McCaleb's exit came in June 2013, after his vision for the company did not align with its direction, and that his role had been limited.[^imp-83-3] This article has not verified his later role in the Stellar Development Foundation.
 
 ## Technology
 
-Wikipedia reports that development of the XRP Ledger began in 2011, by David Schwartz, Jed McCaleb and Arthur Britto.[^2] This is a weak source.
+Ripple's company blog says that in 2011 three engineers who had previously written code for the Bitcoin blockchain, David Schwartz, Jed McCaleb and Arthur Britto, began developing the XRP Ledger.[^imp-83-3] This is a self-reported company account that this article has not checked against an independent source.
 
 Ripple's developer documentation on consensus protections says validators influence only the servers configured to trust them. By default, XRP Ledger servers use recommended validator lists, also called recommended Unique Node Lists (UNLs), published by the XRPL Foundation and Ripple.[^imp-49-6] According to the same page, consensus can continue without problems while less than about 20% of trusted validators are misbehaving at a given time. If more than about 20% are unreachable or not behaving properly, the network fails to reach consensus.[^imp-49-6] The page's 80% figure concerns confirming an invalid transaction, not halting the network.[^imp-49-6]
 
@@ -48,6 +48,8 @@ The release says Ripple entered new markets in prime brokerage and treasury mana
 Ripple announced a $500 million strategic investment at a $40 billion valuation on 5 November 2025, from institutional investors led by funds managed by affiliates of Fortress Investment Group and Citadel Securities.[^imp-49-12][^imp-49-13] The company said it decided to accept $500 million in new common equity, and that the investment followed a recent $1 billion tender offer at the same valuation.[^imp-49-12]
 
 ## Timeline
+
+The History section above sets out the competing accounts of the 2012 founding. The company blog and court documents give NewCoin, Inc. as the original name, followed by OpenCoin, Inc. from October 2012, which the infobox and the 2012-09 row do not reflect.[^imp-83-3][^imp-83-4] The 2011 and 2014 rows have not been checked against a primary or independent source.
 
 | Date | Event |
 |---|---|
@@ -82,3 +84,6 @@ Ripple announced a $500 million strategic investment at a $40 billion valuation 
 
 [^imp-50-1]: [Ripple Announces $500 Million Strategic Investment Led by Fortress and Citadel Securities, Valuing the Company at $40 Billion Following Record Growth](https://ripple.com/ripple-press/ripple-announces-500-million-strategic-investment-led-by-fortress-citadel-securities-valuing-the-company-at-40-billion-following-record-growth/)
 [^imp-50-2]: [Ripple launches $750 million share buyback at $50 billion valuation](https://www.theblock.co/post/393299/ripple-launches-750-million-share-buyback-at-50-billion-valuation)
+
+[^imp-83-3]: [The Stand is Finally Out of Tacos](https://ripple.com/insights/the-stand-is-finally-out-of-tacos/)
+[^imp-83-4]: [Securities and Exchange Commission v. Ripple Labs Inc. et al. (court filing)](https://www.lit-wc.aoshearman.com/siteFiles/42947/EN_Securities_and_Exchange_Commis.pdf)
