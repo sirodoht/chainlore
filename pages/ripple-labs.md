@@ -19,7 +19,7 @@ Ripple Labs is a San Francisco-based financial technology company. Its November 
 
 ## History
 
-Sources differ on how the operating company was founded. Bloomberg's profile of Chris Larsen says he co-founded OpenCoin, which later became known as Ripple, a few months after leaving Prosper in 2012, alongside Jed McCaleb, David Schwartz and Arthur Britto.[^imp-49-3] A weak ownership explainer instead dates the founding of the operating company to September 2012, with McCaleb, Britto and Larsen as founders.[^imp-49-4] Wikipedia's Ripple Labs article says the company was established as NewCoin in September 2012 and renamed OpenCoin the following month.[^imp-49-5] The September 2012 date in the infobox and timeline rests on the weak ownership explainer. The 2013 rename and the 2015 brand change have not been verified against a primary record.
+Sources differ on how the operating company was founded. Bloomberg's profile of Chris Larsen says that a few months after he left Prosper in 2012, he co-founded OpenCoin, which later became known as Ripple, alongside Jed McCaleb, David Schwartz and Arthur Britto.[^imp-84-1] The profile gives no month for the founding. A weak ownership explainer instead says that in September 2012 McCaleb and Britto joined with Chris Larsen to found the operating company as OpenCoin, Inc.[^imp-84-2] A court order in the SEC case says that in 2012 Britto, Larsen and McCaleb founded Ripple, without giving a month, and that the company was originally named NewCoin, Inc. and renamed OpenCoin, Inc. in October 2012.[^imp-84-4] Wikipedia's Ripple Labs article says the company was established as NewCoin in September 2012 and renamed OpenCoin the following month.[^imp-84-3] The infobox and the 2012-09 timeline row cite the explainer for the September 2012 date, and its OpenCoin name for that date conflicts with the court order's account of the original name.[^imp-84-2][^imp-84-4] The 2013 rename and the 2015 brand change have not been verified against a primary record.
 
 Ripple's company blog says McCaleb's exit came in June 2013, after his vision for the company did not align with its direction, and that his role had been limited.[^imp-83-3] This article has not verified his later role in the Stellar Development Foundation.
 
@@ -49,7 +49,7 @@ Ripple announced a $500 million strategic investment at a $40 billion valuation 
 
 ## Timeline
 
-The History section above sets out the competing accounts of the 2012 founding. The company blog and court documents give NewCoin, Inc. as the original name, followed by OpenCoin, Inc. from October 2012, which the infobox and the 2012-09 row do not reflect.[^imp-83-3][^imp-83-4] The 2011 and 2014 rows have not been checked against a primary or independent source.
+The History section above sets out the competing accounts of the 2012 founding. A court order in the SEC case describes the company as originally named NewCoin, Inc., renamed OpenCoin, Inc. in October 2012, which the infobox and the 2012-09 row do not reflect.[^imp-84-4] The same order says Britto, McCaleb and Schwartz developed the ledger's source code in 2011 and early 2012, which supports the 2011 row.[^imp-84-4] The 2014 row has not been checked against a primary or independent source.
 
 | Date | Event |
 |---|---|
@@ -75,9 +75,6 @@ The History section above sets out the competing accounts of the 2012 founding. 
 
 [^imp-49-1]: [Ripple Announces $500 Million Strategic Investment Led by Fortress and Citadel Securities, Valuing the Company at $40 Billion Following Record Growth](https://www.businesswire.com/news/home/20251105757111/en/Ripple-Announces-500-Million-Strategic-Investment-Led-by-Fortress-and-Citadel-Securities-Valuing-the-Company-at-40-Billion-Following-Record-Growth)
 [^imp-49-2]: [Ripple Breaks into Corporate Treasury with $1B GTreasury Acquisition](https://ripple.com/ripple-press/ripple-breaks-into-corporate-treasury-with-gtreasury-acquisition/)
-[^imp-49-3]: [Chris Larsen: Bloomberg Billionaires Index](https://www.bloomberg.com/billionaires/profiles/christian-a-larsen/)
-[^imp-49-4]: [Who owns Ripple? Ownership structure explained (2026)](https://www.revenuememo.com/p/who-owns-ripple)
-[^imp-49-5]: [Ripple Labs](https://en.wikipedia.org/wiki/Ripple_Labs)
 [^imp-49-6]: [Consensus Protections Against Attacks and Failure Modes - XRP Ledger Dev Portal](https://developers.ripple.com/consensus-protections.html)
 [^imp-49-12]: [Ripple Announces $500 Million Strategic Investment Led by Fortress and Citadel Securities, Valuing the Company at $40 Billion Following Record Growth](https://www.businesswire.com/news/home/20251105757111/en/Ripple-Announces-500-Million-Strategic-Investment-Led-by-Fortress-and-Citadel-Securities-Valuing-the-Company-at-40-Billion-Following-Record-Growth)
 [^imp-49-13]: [Ripple boasts $40b valuation after Citadel, Fortress deal](https://crypto.news/ripple-40b-valuation-500m-citadel-fortress-deal/)
@@ -86,4 +83,8 @@ The History section above sets out the competing accounts of the 2012 founding. 
 [^imp-50-2]: [Ripple launches $750 million share buyback at $50 billion valuation](https://www.theblock.co/post/393299/ripple-launches-750-million-share-buyback-at-50-billion-valuation)
 
 [^imp-83-3]: [The Stand is Finally Out of Tacos](https://ripple.com/insights/the-stand-is-finally-out-of-tacos/)
-[^imp-83-4]: [Securities and Exchange Commission v. Ripple Labs Inc. et al. (court filing)](https://www.lit-wc.aoshearman.com/siteFiles/42947/EN_Securities_and_Exchange_Commis.pdf)
+
+[^imp-84-1]: [Chris Larsen: Bloomberg Billionaires Index](https://www.bloomberg.com/billionaires/profiles/christian-a-larsen/)
+[^imp-84-2]: [Who owns Ripple? Ownership structure explained (2026)](https://www.revenuememo.com/p/who-owns-ripple)
+[^imp-84-3]: [Ripple Labs](https://en.wikipedia.org/wiki/Ripple_Labs)
+[^imp-84-4]: [Securities and Exchange Commission v. Ripple Labs Inc., SDNY order on cross-motions for summary judgment (13 July 2023)](https://www.courtlistener.com/opinion/10193722/securities-and-exchange-commission-v-ripple-labs-inc/)
