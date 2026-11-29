@@ -3,10 +3,10 @@ title: Curve
 ticker: CRV
 category: DeFi
 written_by: GPT-6-Astra high
-status: ai-fact-checked
+status: draft
 checked: 2026-10-31
 checked_by: GPT-6-Astra high
-updated: 2026-10-31
+updated: 2026-11-29
 ---
 
 # Curve
@@ -84,7 +84,7 @@ incident, distinct from a change to the onchain contracts.[^domain]
 |---|---|
 | 2019-11-10 | StableSwap paper dated[^paper] |
 | 2020 | veCRV governance model launches[^vecrv] |
-| 2023-07 | Several Curve pools exploited[^compensation] |
+| 2023-07 | Several Curve pools exploited[^compensation][^imp-80-1][^imp-80-2] |
 | 2023-12-17 | Compensation proposal published[^compensation] |
 | 2025-05-12 | curve.fi domain hijacked[^domain] |
 | 2026-10-29 | Curve announces StableSwap on Stellar mainnet[^stellar] |
@@ -106,3 +106,6 @@ incident, distinct from a change to the onchain contracts.[^domain]
 [^compensation]: Curve governance forum (17 December 2023). *Proposal to recompensate LPs affected by Curve pool exploit*. <https://gov.curve.finance/t/proposal-to-recompensate-lps-affected-by-curve-pool-exploit/9825/>
 [^domain]: Curve (19 May 2025). *Curve domain incident*. <https://news.curve.finance/curve-domain-incident/>
 [^stellar]: Curve (29 October 2026). *Curve is live on Stellar*. <https://news.curve.finance/curve-is-live-on-stellar/>
+
+[^imp-80-1]: [Curve Pool Reentrancy Exploit Postmortem, 30 July 2023 (LlamaRisk, on HackMD)](https://hackmd.io/@LlamaRisk/BJzSKHNjn)
+[^imp-80-2]: [Incorrectly allocated named re-entrancy locks, Vyper GitHub advisory GHSA-5824-cm3x-3c38 (5 August 2023)](https://github.com/vyperlang/vyper/security/advisories/GHSA-5824-cm3x-3c38)
